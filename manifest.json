@@ -1,0 +1,27 @@
+{
+  "name": "キーワードクラウド｜ことばの雲",
+  "short_name": "キーワードクラウド",
+  "description": "「この単元をひとことで」「感想のキーワード」などを集めて、多い言葉ほど大きく表示するワードクラウド。端末を回して一人ずつ入れる・まとめて貼りつける（感想文から言葉を取り出す）のどちらでも。言葉をまとめる・消す、色・形を変える、大きく映す・画",
+  "id": "/keyword-cloud/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
